@@ -11,3 +11,19 @@ Vann heima í því að setja upp PHP þannig að það væri með opið fyrir n
 
 06/9 - Tími
 Fer í gegnum fyrstu kennslumyndböndin í Laravel, kynnt routing og frameworkið. Fór svo í það að kynna mér hvaða database ég ætti að nota í þetta.
+
+Vikan 10-14 sept
+
+Fartölvan hrynur í miðvikudagstímanum.
+Föstudagur fer í að skoða lausnir á hýsingu á mysql server og hvort það væri ekki gáfulegt að færa sig yfir í Ubuntu. Windows reyndist mjög erfitt að eiga við þegar það kom að því að setja upp command line paths osfv.
+
+Vikan 17-21 sept
+
+Fartölvan komin í lag og virtualbox komið upp ásamt ubuntu. Hins vegar hrundi ubuntu vélin hjá mér eftir að ég breytti bashrc fælnum í terminal. Hann er breyttur til þess að setja upp paths fyrir Laravel þannig að maður þurfi ekki að vísa beint á frameworkið. Þá fór enn meiri tími í að setja upp vélina uppá nýtt, og þetta skiptið gekk það um helgina vandræðalaus.
+
+Vikan 24-28 sept
+
+Mánudagstími
+Kláraði að installa mysql, mariadb, java(f dbeaver), dbeaver gui(gui fyrir mysql), setti upp halló heimur, bjó til route, tókst að migrate'a úr laravel yfir á mysql server og staðfesti þar með tenginguna á milli þeirra. 
+
+
