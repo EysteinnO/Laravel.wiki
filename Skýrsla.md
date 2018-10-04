@@ -23,7 +23,20 @@ Fartölvan komin í lag og virtualbox komið upp ásamt ubuntu. Hins vegar hrund
 
 Vikan 24-28 sept
 
-Mánudagstími
+Þriðjudagstími
 Kláraði að installa mysql, mariadb, java(f dbeaver), dbeaver gui(gui fyrir mysql), setti upp halló heimur, bjó til route, tókst að migrate'a úr laravel yfir á mysql server og staðfesti þar með tenginguna á milli þeirra. 
+
+Fimmtudagstími
+Ný síða sett upp, kynnti mér Route Model Binding, Layouts til þess að búta niður síður, bjó til master sem inniheldur allt sem þarf. 
+
+Vikan 1-7 október
+
+Þriðjudagstími
+Fór yfir byrjun á forms í laravel ásamt validation á formi og byrjaði á formi sem á að inserta í database. Lenti í smá basli hér að fá þetta til þetta að virka.
+
+Fimmtudagstími
+Unnið í að fá form til þess að virka og inserta í database sem gekk. Form komið upp með validation sem kemur vel í veg fyrir sql injections.
+
+
 
 
